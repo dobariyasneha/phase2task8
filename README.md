@@ -1,6 +1,6 @@
 # Task 2.3: Embeddings & Vector DB
 
-Embeds the 72 chunks from Task 2.2 with Gemini `gemini-embedding-001` (OpenAI `text-embedding-3-small` also supported) (1536 dimensions),
+Embeds the 72 chunks from Task 2.2 with Gemini `gemini-embedding-001` (Gemini `gemini-embedding-001` (OpenAI `text-embedding-3-small` also supported) also supported) (1536 dimensions),
 stores them in PostgreSQL with pgvector, and searches them by cosine similarity.
 
 ## Setup
@@ -29,4 +29,5 @@ stores them in PostgreSQL with pgvector, and searches them by cosine similarity.
 
 ## Security
 `.env` holds the API key and database password. It is in `.gitignore`. Never commit it.
+
 

@@ -1,0 +1,6 @@
+openai
+psycopg[binary]
+pgvector
+python-dotenv
+truststore
+# only if EMBEDDING_PROVIDER=gemini: google-genai
